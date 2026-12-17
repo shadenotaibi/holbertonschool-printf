@@ -27,9 +27,10 @@ static int handle_specifier(char spec, va_list args)
 }
 /**
  * _printf - Produces output according to a format string
- * @format: Format string containing directives
+ * @format: Format string containing characters and conversion specifiers
  *
- * Return: Number of characters printed, or -1 if format is NULL
+ * Return: Number of characters printed, or -1 if format is NULL,
+ *         or if the format string ends with '%'.
  */
 int _printf(const char *format, ...)
 {
