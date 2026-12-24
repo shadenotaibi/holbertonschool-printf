@@ -18,6 +18,8 @@ static int handle_specifier(char spec, va_list args)
 		return (print_string(args));
 	if (spec == 'd' || spec == 'i')
 		return (print_number(args));
+	if (spec == 'b')
+		return (print_binary(args));
 	if (spec == '%')
 		return (write(1, &percent, 1));
 
