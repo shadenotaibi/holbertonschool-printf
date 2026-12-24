@@ -20,6 +20,14 @@ static int handle_specifier(char spec, va_list args)
 		return (print_number(args));
 	if (spec == 'b')
 		return (print_binary(args));
+	if (spec == 'u')
+		return (print_unsigned(args));
+	if (spec == 'o')
+		return (print_octal(args));
+	if (spec == 'x')
+		return (print_hex(args));
+	if (spec == 'X')
+		return (print_hex_upper(args));
 	if (spec == '%')
 		return (write(1, &percent, 1));
 
